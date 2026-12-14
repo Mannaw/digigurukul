@@ -51,6 +51,15 @@
 </main>
 
 <footer><a class="brand" href="#"><span class="brand-icon">DG</span><span>Digi<span>Gurukul</span></span></a><p>© <span id="year"></span> DigiGurukul. सर्वाधिकार सुरक्षित।</p><p><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms</a></p></footer>
-<script src="script.js"></script>
+<script>
+function buyCourse(name) {
+  if (name === 'ChatGPT और AI सीखें') {
+    window.location.href = 'https://www.toropay.co.in/pay/URZPkylNu7';
+  } else {
+    alert('इस कोर्स का पेमेंट लिंक जल्द जोड़ा जाएगा।');
+  }
+}
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
 </body>
 </html>
